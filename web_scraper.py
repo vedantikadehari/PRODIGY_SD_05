@@ -22,11 +22,11 @@ def scrape_data():
 
         data.append([name, price, rating])
 
-    # save to CSV
+    
     df = pd.DataFrame(data, columns=["Name", "Price", "Rating"])
     df.to_csv("books.csv", index=False)
 
-    # show in table
+    
     show_data(data)
 
     status_label.config(text="Scraping completed! Data saved to books.csv")
@@ -40,7 +40,7 @@ def show_data(data):
         table.insert("", "end", values=row)
 
 
-# ---------------- GUI ----------------
+
 window = tk.Tk()
 window.title("E-Commerce Web Scraper")
 window.geometry("750x450")
